@@ -59,7 +59,7 @@
 
       <section class="legal-document">
         <article class="legal-content">
-          <p class="legal-date">Última atualização: 16 de setembro de 2026</p>
+          <p class="legal-date">Última atualização: 27 de novembro de 2026</p>
           <p>Esta Política de Privacidade explica quais informações podem ser tratadas pelo RunEvo, para quais finalidades essas informações são utilizadas, como funcionam as integrações com serviços de terceiros e quais são os direitos do usuário.</p>
           <p>O RunEvo é atualmente um projeto independente em desenvolvimento, não constituído, até a data desta política, como pessoa jurídica própria.</p>
           <p>Ao utilizar o aplicativo RunEvo, o usuário declara estar ciente das práticas descritas nesta Política de Privacidade.</p>
@@ -154,24 +154,16 @@
           <p>O aplicativo não utiliza o GPS do celular para registrar corridas.</p>
           <p>O RunEvo também não foi desenvolvido para manter um histórico próprio de atividades contendo rotas GPS ou mapas das corridas realizadas pelo atleta.</p>
           <p>O objetivo principal do aplicativo é: planejar → estruturar → organizar → acompanhar o treinamento.</p>
-          <p>A execução da corrida pode ocorrer por meio de um relógio esportivo ou outra plataforma compatível.</p>
+          <p>O atleta executa sua corrida de forma independente e confirma o treino no RunEvo.</p>
         </section>
-        <section id="integracao-com-relogios-e-plataformas-esportivas">
-          <h2><span>6.</span> INTEGRAÇÃO COM RELÓGIOS E PLATAFORMAS ESPORTIVAS</h2>
-          <p>Quando uma integração compatível estiver disponível, o usuário poderá optar por enviar um treino estruturado pelo RunEvo para uma plataforma ou dispositivo esportivo compatível.</p>
-          <p>O fluxo esperado é:</p>
-          <p>RunEvo → relógio/plataforma esportiva → execução do treino → Strava → RunEvo</p>
-          <p>Nesse fluxo, o RunEvo é responsável pela criação e organização do treino.</p>
-          <p>O relógio ou plataforma esportiva é utilizado pelo atleta para executar o treinamento.</p>
-          <p>Após a realização, a atividade poderá ser sincronizada pelo serviço esportivo utilizado pelo atleta, como o Strava, de acordo com as configurações e autorizações concedidas pelo próprio usuário.</p>
-          <p>O RunEvo poderá utilizar a integração para identificar que o treino planejado foi realizado e atualizar o respectivo status no plano.</p>
+        <section id="conexao-opcional-com-strava">
+          <h2><span>6.</span> CONEXÃO OPCIONAL COM O STRAVA</h2>
+          <p>O atleta pode autorizar a conexão com o Strava para conferir uma corrida e vinculá-la ao treino do mesmo dia. Essa conexão é opcional e não é necessária para utilizar a planilha.</p>
         </section>
         <section id="confirmacao-de-conclusao-do-treino">
           <h2><span>7.</span> CONFIRMAÇÃO DE CONCLUSÃO DO TREINO</h2>
-          <p>O objetivo principal do retorno das integrações esportivas atualmente planejadas para o RunEvo é permitir a identificação da conclusão do treino planejado.</p>
-          <p>Dessa forma, o aplicativo poderá receber uma informação que permita, por exemplo, identificar: Treino planejado → concluído.</p>
-          <p>Essa informação pode ser utilizada para atualizar o acompanhamento do plano e permitir que o atleta prossiga com sua programação.</p>
-          <p>O funcionamento específico poderá variar de acordo com a plataforma integrada e suas respectivas APIs.</p>
+          <p>A conclusão é confirmada pelo próprio atleta no RunEvo, com os quilômetros realizados, percepção de esforço e observações que optar por informar.</p>
+          <p>Vincular uma corrida do Strava serve para conferência e não preenche automaticamente os dados nativos do RunEvo, não conclui o treino e não adapta a planilha.</p>
         </section>
         <section id="dados-de-gps-e-localizacao">
           <h2><span>8.</span> DADOS DE GPS E LOCALIZAÇÃO</h2>
@@ -186,35 +178,24 @@
             <li>armazenar coordenadas GPS de corridas;</li>
             <li>funcionar como aplicativo de navegação esportiva.</li>
           </ul>
-          <p>Caso uma plataforma externa utilizada pelo atleta, como um relógio esportivo ou o Strava, colete dados de localização durante uma atividade, esse tratamento ocorre de acordo com as funcionalidades, configurações e políticas de privacidade da respectiva plataforma.</p>
+          <p>Caso uma plataforma externa utilizada pelo atleta, como o Strava, colete dados de localização durante uma atividade, esse tratamento ocorre de acordo com as funcionalidades, configurações e políticas de privacidade da respectiva plataforma.</p>
         </section>
         <section id="strava">
           <h2><span>9.</span> STRAVA</h2>
-          <p>O RunEvo poderá utilizar integração com o Strava para facilitar a identificação da realização de treinamentos planejados.</p>
-          <p>Quando o usuário autorizar essa integração, o RunEvo poderá receber informações disponibilizadas pela API do Strava dentro das permissões concedidas.</p>
-          <p>O uso dessas informações tem como finalidade principal relacionar uma atividade realizada ao treinamento planejado no RunEvo e atualizar seu status.</p>
+          <p>Os dados recebidos do Strava são exibidos exclusivamente ao atleta que autorizou a conexão e mantidos apenas em cache transitório por até sete dias, com expiração e exclusão. Eles não são enviados ao Google Gemini ou a outros modelos de inteligência artificial, nem utilizados na geração ou adaptação de planilhas, em análises de evolução ou em imagens compartilhadas. Os registros manuais do RunEvo são tratados separadamente. Ao desconectar ou revogar a autorização, o RunEvo exclui o cache e invalida a conexão; a exclusão dos dados e credenciais remanescentes é concluída em até 30 dias. Exclusões de atividades no Strava são refletidas em até 48 horas.</p>
+          <p>O Strava pode coletar e utilizar informações sobre o acesso à sua API para operação, suporte, melhorias e verificação de conformidade, conforme sua própria política.</p>
+          <p>Quando o atleta autoriza a conexão, o RunEvo pode receber as corridas permitidas pelo Strava para que ele escolha uma atividade do dia e a vincule ao treino planejado.</p>
+          <p>O uso dessas informações tem como finalidade principal permitir que o atleta confira e vincule uma atividade ao treinamento planejado. A conclusão e os quilômetros registrados no RunEvo são informados pelo próprio atleta.</p>
           <p>O RunEvo não utiliza a integração com o Strava com a finalidade de transformar o aplicativo em um registrador próprio de atividades ou de substituir o Strava como plataforma de acompanhamento esportivo.</p>
           <p>O tratamento realizado pelo Strava está sujeito aos próprios termos e à política de privacidade do serviço.</p>
         </section>
-        <section id="garmin-e-outras-plataformas">
-          <h2><span>10.</span> GARMIN E OUTRAS PLATAFORMAS</h2>
-          <p>O RunEvo poderá oferecer integração com plataformas e dispositivos esportivos compatíveis, incluindo, conforme disponibilidade técnica e autorização das respectivas plataformas:</p>
-          <ul>
-            <li>Garmin / Garmin Connect;</li>
-            <li>COROS;</li>
-            <li>Polar / Polar Flow;</li>
-            <li>Amazfit / Zepp;</li>
-            <li>Strava;</li>
-            <li>outras plataformas que venham a ser incorporadas ao serviço.</li>
-          </ul>
-          <p>Essas integrações podem permitir o envio de treinos estruturados para plataformas ou dispositivos compatíveis e, posteriormente, a identificação da realização desses treinamentos.</p>
-          <p>A disponibilidade de cada integração depende das APIs, permissões, requisitos técnicos e políticas estabelecidas por cada fornecedor.</p>
-          <p>O RunEvo não garante que determinada integração estará permanentemente disponível.</p>
-          <p>Cada plataforma externa possui seus próprios termos de uso e políticas de privacidade, que também devem ser observados pelo usuário.</p>
+        <section id="servicos-esportivos-de-terceiros">
+          <h2><span>10.</span> SERVIÇOS ESPORTIVOS DE TERCEIROS</h2>
+          <p>A conexão esportiva disponível no RunEvo é com o Strava. Seu funcionamento depende da API e das permissões concedidas pelo atleta.</p>
         </section>
         <section id="dados-de-terceiros">
           <h2><span>11.</span> DADOS DE TERCEIROS</h2>
-          <p>Quando o usuário conecta uma conta de terceiros ao RunEvo, como uma conta do Strava ou outra plataforma esportiva compatível, determinadas informações poderão ser disponibilizadas ao RunEvo conforme as permissões autorizadas.</p>
+          <p>Quando o usuário conecta sua conta do Strava ao RunEvo, determinadas informações podem ser disponibilizadas conforme as permissões autorizadas.</p>
           <p>O RunEvo busca utilizar essas informações somente para as finalidades relacionadas às funcionalidades solicitadas pelo usuário.</p>
           <p>O usuário pode revogar permissões concedidas diretamente na respectiva plataforma de terceiros, quando essa funcionalidade estiver disponível.</p>
           <p>A revogação de uma autorização poderá impedir o funcionamento de determinadas funcionalidades do RunEvo.</p>
@@ -247,7 +228,7 @@
             <li>gerar e estruturar treinamentos;</li>
             <li>organizar o calendário de treinamento;</li>
             <li>acompanhar a execução do planejamento;</li>
-            <li>identificar a conclusão de treinamentos por meio das integrações disponíveis;</li>
+            <li>permitir que o atleta confira e vincule uma corrida do Strava ao treino do dia, quando autorizar a conexão;</li>
             <li>disponibilizar recursos premium;</li>
             <li>processar assinaturas e pagamentos relacionados aos recursos premium;</li>
             <li>enviar comunicações necessárias ao funcionamento da conta;</li>
@@ -348,7 +329,7 @@
           <p>Ao solicitar a exclusão, os dados associados à conta poderão ser removidos ou anonimizados, respeitando eventuais informações que precisem ser mantidas por obrigação legal ou para exercício regular de direitos.</p>
           <p>A exclusão da conta poderá resultar na perda permanente dos planos, configurações e demais informações associadas à conta.</p>
           <p>Quando houver integrações com serviços externos, a exclusão da conta no RunEvo não significa necessariamente a exclusão automática dos dados mantidos por essas plataformas.</p>
-          <p>Por exemplo, informações mantidas pelo Strava, Garmin, COROS, Polar ou outras plataformas deverão ser excluídas ou gerenciadas diretamente pelo usuário junto ao respectivo serviço, conforme as funcionalidades disponibilizadas por cada plataforma.</p>
+          <p>Por exemplo, informações mantidas pelo Strava ou outras plataformas externas deverão ser excluídas ou gerenciadas diretamente pelo usuário junto ao respectivo serviço, conforme as funcionalidades disponibilizadas por cada plataforma.</p>
         </section>
         <section id="direitos-do-usuario">
           <h2><span>22.</span> DIREITOS DO USUÁRIO</h2>
@@ -413,10 +394,6 @@
             <li>Resend;</li>
             <li>RevenueCat;</li>
             <li>Strava;</li>
-            <li>Garmin;</li>
-            <li>COROS;</li>
-            <li>Polar;</li>
-            <li>Amazfit/Zepp;</li>
             <li>lojas de aplicativos;</li>
             <li>outros fornecedores de infraestrutura ou integração.</li>
           </ul>
@@ -447,7 +424,7 @@
           <p>RunEvo</p>
           <p>E-mail: <a href="mailto:contato@runevo.com.br">contato@runevo.com.br</a></p>
           <p>Site: <a href="https://runevo.com.br">https://runevo.com.br</a></p>
-          <p>Última atualização: 16 de setembro de 2026.</p>
+          <p>Última atualização: 27 de novembro de 2026.</p>
         </section>
       </article>
       </section>
